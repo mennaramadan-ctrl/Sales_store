@@ -1,103 +1,97 @@
 # 🛒 Sales-Store 📊📈
 
-<div align="center">
-
-![Sales](https://img.shields.io/badge/Project-Sales%20Analytics-blue?style=for-the-badge)
-![PowerBI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-Analysis-green?style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-Queries-orange?style=for-the-badge)
-![Excel](https://img.shields.io/badge/Excel-Cleaning-success?style=for-the-badge)
-
-</div>
-
-<br>
-
-**Sales Store** is a retail analytics project that explores the relationships between products, regions, customers, discounts, and profitability.  
-Using **SQL · Python · Excel · Power Query · DAX · Power BI**, we built an interactive dashboard with KPIs, sales insights, segmentation, and actionable recommendations.
+![Sales](https://img.shields.io/badge/Project-Sales%20Analytics-blue?style=for-the-badge) ![PowerBI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?style=for-the-badge)
 
 ---
 
-## 📌 Project Description
+## 📌 Project Name
 
-This project aims to transform raw sales data into clear business insights that help decision-makers understand:
+**Sales Store**: Retail Sales Analytics Dashboard
 
-- Overall sales performance and trends over time  
-- Most profitable products, categories, and regions  
-- Impact of discounts on net profit  
-- Customer behavior and segmentation  
-- Key Performance Indicators (Sales · Profit · Quantity · Margin)
+---
+
+## 💡 Project Idea
+
+**Sales Store** is a retail analytics project that explores the relationships between products, regions, customers, discounts, and profitability.
+Using **Power BI** only, we cleaned the data, built the data model, created DAX measures, and designed an interactive dashboard with KPIs, sales insights, and segmentation.
+
+The project transforms raw sales data into clear business insights that help decision-makers understand:
+
+- Overall sales performance and trends over time
+- Most profitable products, categories, and regions
+- Impact of discounts on net profit
+- Customer behavior and segmentation
 
 The final deliverable is an interactive **Power BI dashboard** that allows filtering by region, category, segment, and time period.
 
 ---
 
-## 🔄 Project Flow
+## 👥 Team Members
 
-```text
-1. Data Collection          →  Gathering raw sales data (Excel / CSV)
-2. Data Cleaning            →  Cleaning data using Python + Excel + Power Query
-3. Data Storage & Querying  →  Loading cleaned data into SQL for analysis
-4. Exploratory Analysis     →  Exploratory analysis using Python + SQL
-5. KPI Modeling             →  Creating DAX measures in Power BI
-6. Dashboard Development    →  Building interactive visualizations
-7. Insights & Presentation  →  Extracting insights and delivering recommendations
-```
+- ⭐️ **Eman Ramadan** (Team Leader)
+- ⭐️ **Rana Mohamed Ismail**
+- ⭐️ **Salma Mohamed**
+- ⭐️ **Basmala Gamal**
+- ⭐️ **Toqa Abdel Muttalib**
 
 ---
 
-## 🛠️ Tools & Technologies
+## 🗓️ Work Plan
 
-| Tool              | Purpose                              |
-|-------------------|--------------------------------------|
-| **Excel**         | Initial data inspection & cleaning   |
-| **Python**        | Data cleaning, EDA, and analysis     |
-| **SQL**           | Querying, aggregations & KPIs        |
-| **Power Query**   | Data transformation                  |
-| **DAX**           | Calculated measures & KPIs           |
-| **Power BI**      | Interactive dashboard & storytelling |
-| **VS Code**       | Code editing                         |
+| Step | Phase | Description |
+| ---- | ----- | ----------- |
+| 1 | Data Collection | Gathering the raw sales data |
+| 2 | Data Cleaning | Cleaning and preparing the data in Power BI |
+| 3 | Data Modeling | Building the data model and relationships in Power BI |
+| 4 | DAX Measures | Creating DAX measures and KPIs |
+| 5 | Dashboard Development | Designing and building the interactive dashboard |
+| 6 | Insights & Presentation | Extracting insights and presenting the final results |
 
 ---
 
-## 👥 Team Members & Responsibilities
+## 🎯 Roles & Responsibilities
 
-| Team Member                  | Role                                              |
-|------------------------------|---------------------------------------------------|
-| ⭐️ **Eman Ramadan**          | Team Leader · Presentation · Project Coordination |
-| ⭐️ **Rana Mohamed Ismail**   | Dashboard Development & Dashboard Design          |
-| ⭐️ **Taqi Abdel Muttalib**   | DAX Measures & Calculations                       |
-| ⭐️ **Salma Mohamed**         | Data Cleaning · Data Preparation · Data Storage   |
-| ⭐️ **Basmala Gamal**         | Forecasting & Analysis using Python               |
+| Team Member | Role & Responsibilities |
+| ----------- | ----------------------- |
+| **Eman Ramadan** | Team Leader · Data Cleaning · Presentation |
+| **Rana Mohamed Ismail** | Dashboard Development & Design |
+| **Salma Mohamed** | Dashboard Development & Design |
+| **Basmala Gamal** | DAX Measures |
+| **Toqa Abdel Muttalib** | Data Modeling |
+
+---
+
+## 📈 KPIs
+
+- **Total Sales**
+- **Total Profit**
+- **Total Quantity**
+- **Profit Margin**
+- **YoY Growth %**
 
 ---
 
 ## 👨‍🏫 Instructor
 
-### 🔹 Eng. Mohamed Assem
+**Eng. Mohamed Assem**
 
 ---
 
-## 📂 Suggested Project Structure
+## 📂 Project Files
 
-```text
-Sales-Store/
+```
+Sales_store/
 │
-├── 📁 data/
-│   ├── raw/                  # Original data files
-│   └── cleaned/              # Cleaned datasets
-│
-├── 📁 sql/                   # SQL scripts
-├── 📁 python/                # Python scripts / notebooks
-├── 📁 powerbi/               # Power BI dashboard (.pbix)
-├── 📁 excel/                 # Excel files
+├── 📁 Raw_Data/                  # Original data files
+├── 📁 cleaned_Data/              # Cleaned datasets
+├── 📁 Data_Modeling/             # Data model files
+├── 📁 DAX/                       # DAX measures
+├── 📊 Dashboard _Final1 (1).pbix # Power BI dashboard
 └── 📄 README.md
 ```
 
 ---
 
-<div align="center">
+### ✨ Thank you for visiting ✨
 
-### ✨ Thank you for visiting ✨  
 **Have a wonderful day 🙏🏻🌷**
-
-</div>
