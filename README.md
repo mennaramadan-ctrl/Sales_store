@@ -1,4 +1,4 @@
-# 🛒 Sales-Store 📊📈
+# 🛒 Sales Store Analysis 📊📈
 
 ![Sales](https://img.shields.io/badge/Project-Sales%20Analytics-blue?style=for-the-badge) ![PowerBI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?style=for-the-badge)
 
@@ -6,13 +6,13 @@
 
 ## 📌 Project Name
 
-**Sales Store**: Retail Sales Analytics Dashboard
+**Sales Store Analysis**
 
 ---
 
 ## 💡 Project Idea
 
-**Sales Store** is a retail analytics project that explores the relationships between products, regions, customers, discounts, and profitability.
+**Sales Store Analysis**  is a data analytics project that explores the relationships between products, regions, customers, discounts, and profitability.relationships between products, regions, customers, discounts, and profitability.
 Using **Power BI** only, we cleaned the data, built the data model, created DAX measures, and designed an interactive dashboard with KPIs, sales insights, and segmentation.
 
 The project transforms raw sales data into clear business insights that help decision-makers understand:
@@ -64,10 +64,12 @@ The final deliverable is an interactive **Power BI dashboard** that allows filte
 ## 📈 KPIs
 
 - **Total Sales**
-- **Total Profit**
-- **Total Quantity**
-- **Profit Margin**
-- **YoY Growth %**
+- **Sales YoY (Year over Year)**
+- **Sales MoM (Month over Month)**
+- **MoM Sales Diff**
+- **Average Delivery Days**
+- **Orders per Customer**
+- **Sales per Customer**
 
 ---
 
